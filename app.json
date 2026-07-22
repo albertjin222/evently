@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Evently",
+    "slug": "evently",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "evently",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": { "bundleIdentifier": "com.albertjin.evently" },
+    "android": { "package": "com.albertjin.evently" }
+  }
+}
